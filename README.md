@@ -16,6 +16,9 @@
   <a href="#license">License</a>
 </p>
 
+> [!IMPORTANT]
+> **Responsible use.** ImAIg3 Studio is intended for ordinary, responsible use. Do not use it to create, edit, or share images intended to harm, threaten, or harass any person, community, organization, or other entity. Respect people’s beliefs, religions, and sentiments.
+
 ![ImAIg3 Studio in Original Plum dark mode, with a prompt, generation controls, and a finished greenhouse image](docs/readme-studio-dark.jpg)
 
 ## Studio in motion
