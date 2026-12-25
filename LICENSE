@@ -1,0 +1,44 @@
+ImAIg3 Studio Personal Use License
+
+Copyright (c) 2026 Niraj Ghode. All rights reserved except as expressly
+granted below.
+
+1. Personal use
+
+Niraj Ghode (the Licensor) grants you, as an individual, a free,
+nonexclusive, nontransferable license to install, copy, run, and modify
+ImAIg3 Studio privately for your own personal, noncommercial purposes.
+Keep this license and the copyright notice with your copies.
+
+2. Commercial use
+
+Commercial use requires the Licensor's prior written permission or a
+paid commercial license issued by the Licensor. Commercial use includes
+use for a business or employer, paid or client work, and using the
+software to provide a product or service for commercial advantage or
+financial compensation. This includes using the software to create or
+edit images for those purposes.
+
+For commercial permission or pricing, contact Niraj Ghode through
+https://github.com/nirajghode29/ImAIge/issues/new?title=Commercial%20licensing%20inquiry
+
+3. Scope
+
+This license applies to the ImAIg3 Studio material owned by the
+Licensor. Third-party software, model weights, and other material
+identified as third-party are governed by their own terms. The bundled
+Comfy Org FLUX prompt templates are provided under the MIT License in
+backend/flux-prompts-LICENSE.txt.
+
+This license grants no right to redistribute, sell, or sublicense the
+software or modified copies. All rights not expressly granted are
+reserved. This license does not assert ownership of images you create.
+
+4. Warranty and liability
+
+To the extent permitted by applicable law, the software is provided
+"as is", without warranties of any kind, express or implied, including
+merchantability, fitness for a particular purpose, and noninfringement.
+To the extent permitted by applicable law, the Licensor is not liable
+for claims, damages, or other liability arising from the software or
+its use.

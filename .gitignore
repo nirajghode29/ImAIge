@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+app_data/
+outputs/
+*.log
+.deepeval/
+
+# Local development records and reference screenshots
+/docs/token-usage-*.json
+/docs/smart-shape-selection.jpg
