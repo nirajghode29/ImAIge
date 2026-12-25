@@ -19,7 +19,7 @@
 > [!IMPORTANT]
 > **Responsible use.** ImAIg3 Studio is intended for ordinary, responsible use. Do not use it to create, edit, or share images intended to harm, threaten, or harass any person, community, organization, or other entity. Respect people’s beliefs, religions, and sentiments.
 
-![ImAIg3 Studio in Original Plum dark mode, with a prompt, generation controls, and a finished greenhouse image](docs/readme-studio-dark.jpg)
+![ImAIg3 Studio with a black dark-mode background, a prompt, generation controls, and a finished greenhouse image](docs/readme-studio-dark.jpg)
 
 ## Studio in motion
 
@@ -35,7 +35,7 @@ The demo uses the studio’s CPU preview worker with a previously generated gree
 | **Edit a specific area** | Crop for context and select a shape with SAM 2.1 Tiny, a brush, a lasso, or a color wand. The compositor keeps the original dimensions and preserves unselected pixels. |
 | **Explore multiple versions** | Compare with the previous image, undo or redo an edit, or branch from an earlier version. Each canvas saves its own prompts, settings, and history. |
 | **Find and save your work** | Search your local library and export PNGs with prompt, seed, and settings stored in their metadata. |
-| **Make the workspace yours** | Choose from five palettes in dark or light mode. Adjust or pause the Twin Ripple particle animation. |
+| **Make the workspace yours** | Choose from five palettes with a pure black background in dark mode or a tinted background in light mode. Adjust or pause the Twin Ripple particle animation. |
 
 <table>
   <tr>

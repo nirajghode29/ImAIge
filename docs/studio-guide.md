@@ -1,8 +1,8 @@
 # ImAIg3 Studio User Guide
 
-A local image studio for **MOSS Image SFT** generation, **Qwen Image Edit NF4** editing, and **FLUX 3 Image Klein INT8** generation and editing. A dark plum interface pairs a prompt composer with an animated canvas, live image previews, independent session tabs, image history, and a searchable local library.
+A local image studio for **MOSS Image SFT** generation, **Qwen Image Edit NF4** editing, and **FLUX 3 Image Klein INT8** generation and editing. The interface pairs a prompt composer with an animated canvas, live image previews, independent session tabs, image history, and a searchable local library.
 
-The main workspace fits the desktop window, with a compact multicolor **A space for your imagination** heading. Fine-tune opens in a dialog so settings do not push the create/edit actions below the window. Narrow windows use a **Controls / Canvas** switch. **Appearance** in the top bar offers Original Plum, Mint Arcade, Lavender Day, Peach Garden, and Blue Hour; every palette has Dark and Light modes. UI and particle preferences save in this browser and synchronize between its open app tabs. The image canvas remains black in every mode.
+The main workspace fits the desktop window, with a compact multicolor **A space for your imagination** heading. Fine-tune opens in a dialog so settings do not push the create/edit actions below the window. Narrow windows use a **Controls / Canvas** switch. **Appearance** in the top bar offers Original Plum, Mint Arcade, Lavender Day, Peach Garden, and Blue Hour as accent palettes in Dark mode and color schemes in Light mode. Dark mode uses a pure black page background with neutral panels. UI and particle preferences save in this browser and synchronize between its open app tabs. The image canvas remains black in every mode.
 
 ## Start on Windows
 

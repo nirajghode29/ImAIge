@@ -1,16 +1,15 @@
-/* UI palettes are independent of the black image canvas and its pixel colors. */
+/* Dark surfaces are neutral. Each palette supplies its own accents. */
 :root{
   --theme-h:272;--theme-warm:21;--accent-lightness:77%;
-  --bg:hsl(var(--theme-h) 20% 10%);--rail:hsl(var(--theme-h) 20% 12%);
-  --panel:hsl(var(--theme-h) 19% 14%);--panel2:hsl(var(--theme-h) 18% 18%);
-  --input-bg:hsl(var(--theme-h) 21% 10%);--soft:hsl(var(--theme-h) 20% 21%);
-  --text:hsl(var(--theme-h) 35% 94%);--secondary:hsl(var(--theme-h) 22% 78%);--muted:hsl(var(--theme-h) 16% 67%);
-  --line:hsl(var(--theme-h) 21% 58% / .2);--accent:hsl(var(--theme-h) 76% var(--accent-lightness));
+  --bg:#000;--rail:#080808;--panel:#111;--panel2:#191919;
+  --input-bg:#080808;--soft:#222;
+  --text:#f2f2f2;--secondary:#c9c9c9;--muted:#a4a4a4;
+  --line:#ffffff30;--accent:hsl(var(--theme-h) 76% var(--accent-lightness));
   --accent-soft:hsl(var(--theme-h) 29% 25%);--accent-ink:hsl(var(--theme-h) 72% 88%);
   --purple:var(--accent);--mint:#9adbc0;--orange:#f8b39b;--pink:#df94bd;
   --action-start:hsl(var(--theme-h) 70% 82%);--action-end:hsl(var(--theme-warm) 77% 80%);--action-ink:#291c33;
   --success:#a2dfbd;--success-bg:#75a98b18;--warning:#f1bf93;--warning-bg:#b8835a1c;
-  --danger:#efadbb;--danger-bg:#633b494d;--backdrop:#0c0916ad;--shadow:#00000026;
+  --danger:#efadbb;--danger-bg:#633b494d;--backdrop:#000000ad;--shadow:#00000026;
   --heading-start:#fff5ff;--heading-end:var(--action-end);--canvas-text:#e8dcf5;--canvas-muted:#b7a2cb;
   color-scheme:dark;background:var(--bg);
 }
@@ -31,7 +30,7 @@
 }
 :root[data-mode="light"][data-scheme="mint"]{--accent-lightness:29%}
 :root[data-mode="light"][data-scheme="peach"]{--accent-lightness:33%}
-:root[data-scheme="plum"][data-mode="dark"]{--bg:#171420;--rail:#1c1825;--panel:#211d2b;--panel2:#282332;--input-bg:#191620;--accent:#c4a3f6;--accent-soft:#3c2e50}
+:root[data-scheme="plum"][data-mode="dark"]{--accent:#c4a3f6;--accent-soft:#3c2e50}
 body{background:var(--bg);color:var(--text)}
 button:hover:not(:disabled){filter:none}
 input,textarea,select{accent-color:var(--accent)}
@@ -164,6 +163,8 @@ input::placeholder,textarea::placeholder{color:var(--muted)}
 .mask-settings output{color:var(--accent)}
 .region-canvas-wrap{background:#050306;border-color:var(--line)}
 .region-loading{background:#15101de8;color:#ead7f6}
+:root[data-mode="dark"] .region-canvas-wrap{background:#000}
+:root[data-mode="dark"] :is(.render-overlay,.compare-label,.region-loading){background:#171717eb;border-color:var(--line);color:var(--text)}
 .mobile-composer-toggle{background:var(--accent-soft);color:var(--accent-ink);border-color:var(--line)}
 .toast{background:var(--panel2);color:var(--text);border-color:var(--accent);box-shadow:0 10px 40px var(--shadow)}
 .toast.error{background:var(--panel);color:var(--danger);border-color:var(--danger)}
